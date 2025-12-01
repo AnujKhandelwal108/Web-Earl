@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>E-commerce Layout</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar" role="region" aria-label="Top bar">
+    <div class="top-inner container">
+      <div class="top-left">
+        <span class="top-item">English</span>
+        <span class="top-item">Dollar</span>
+      </div>
+
+      <div class="top-right">
+        <a class="top-link" href="#">Tracking Package</a>
+        <a class="top-link" href="#">FAQ</a>
+        <a class="top-link" href="#">About Us</a>
+        <a class="top-link" href="#">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAV -->
+  <header class="main-nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner container">
+
+      <div class="left-area" style="display:flex; align-items:center; gap:12px;">
+        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+          <span class="hamburger-box"><span class="hamburger-inner"></span></span>
+        </button>
+
+        <div class="brand">ECOMMERCE</div>
+      </div>
+
+      <div class="center-area" style="display:flex; align-items:center; gap:12px; flex:1;">
+        <div class="search-wrap" style="flex:1; display:flex; justify-content:center;">
+          <form class="search" role="search" aria-label="Site search" style="width:100%; max-width:540px; display:flex;">
+            <label for="main-search" class="sr-only">Search</label>
+            <input id="main-search" type="search" placeholder="Search here" aria-label="Search" />
+            <button class="search-btn" type="submit" aria-label="Search">🔍</button>
+          </form>
+        </div>
+
+        <nav id="primary-nav" class="nav-links" aria-label="Primary" role="navigation">
+          <a class="nav-link" href="#">All Category ▾</a>
+          <a class="nav-link" href="#">Gift Cards</a>
+          <a class="nav-link" href="#">Special Event</a>
+        </nav>
+      </div>
+
+      <div class="right-area icons" style="display:flex; gap:8px; align-items:center;">
+        <button class="icon-btn heart" aria-label="Wishlist">♡</button>
+        <button class="icon-btn user" aria-label="Account">👤</button>
+        <button class="icon-btn cart" aria-label="Cart">🛒</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN PAGE -->
+  <main class="page container">
+
+    <!-- HERO SECTION -->
+    <section class="hero-grid">
+
+      <!-- BIG LEFT IMAGE -->
+      <article class="hero-left card">
+        <img src="assets/image 3.png" class="hero-img" alt="Color of summer outfit">
+
+        <div class="hero-overlay">
+          <h1 class="hero-title">Color of<br>Summer<br>Outfit</h1>
+          <p class="hero-sub">100+ Collections for your outfit inspirations in this summer</p>
+
+          <a href="#" class="btn-cta">VIEW COLLECTIONS</a>
+        </div>
+      </article>
+
+      <!-- RIGHT 2 CARDS -->
+      <aside class="hero-right">
+
+        <div class="side-card top card">
+          <img src="assets/image 4.png" class="side-img" alt="Outdoor active collection">
+          <div class="side-label">Outdoor<br>Active</div>
+        </div>
+
+        <div class="side-card bottom card">
+          <img src="assets/image 5.png" class="side-img" alt="Casual comfort collection">
+          <div class="side-label">Casual<br>Comfort</div>
+        </div>
+
+      </aside>
+
+    </section>
+
+    <!-- CASUAL INSPIRATIONS SECTION -->
+    <section class="casual-section">
+      <div class="casual-grid">
+
+        <!-- Left text card -->
+        <div class="casual-text card">
+          <div class="casual-content">
+            <h2 class="casual-title">Casual<br>Inspirations</h2>
+            <p class="casual-desc">
+              Our favorite combinations for casual outfit that can inspire you to apply on your daily activity.
+            </p>
+            <a href="#" class="btn-outline">BROWSE INSPIRATIONS</a>
+          </div>
+        </div>
+
+        <!-- Middle image card -->
+        <div class="casual-card card">
+          <img src="assets/image 7.png" alt="Say it with Shirt" class="casual-img">
+          <div class="casual-card-label">Say it<br>with Shirt</div>
+          <button class="casual-arrow" aria-hidden="true">↗</button>
+        </div>
+
+        <!-- Right image card -->
+        <div class="casual-card card">
+          <img src="assets/image 8.png" alt="Funky never get old" class="casual-img">
+          <div class="casual-card-label">Funky never<br>get old</div>
+          <button class="casual-arrow" aria-hidden="true">↗</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TRENDING HEADER -->
+    <section class="trending-section" aria-label="Trending filters">
+      <div class="trending-inner" style="display:flex; align-items:center; justify-content:space-between;">
+        <h3 class="trending-title">Trending</h3>
+
+        <div class="trending-filters" role="tablist" aria-label="Trending categories">
+          <button class="pill" role="tab">SHORTS</button>
+          <button class="pill" role="tab">HAT</button>
+          <button class="pill" role="tab">JACKETS</button>
+          <button class="pill pill-active" role="tab" aria-selected="true">SHOES</button>
+          <button class="pill" role="tab">T-SHIRT</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRENDING PRODUCTS GRID -->
+    <section class="products-section">
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/image 9.png" class="product-img" alt="Casual Shoe">
+            <button class="fav-btn" aria-label="Add Casual Shoe to favorites">♡</button>
+          </div>
+          <h4 class="product-title">Casual Shoe</h4>
+          <p class="product-price">$225</p>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/image 11.png" class="product-img" alt="Skateboard Shoe">
+            <button class="fav-btn" aria-label="Add Skateboard Shoe to favorites">♡</button>
+          </div>
+          <h4 class="product-title">Skateboard Shoe</h4>
+          <p class="product-price">$125</p>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/image 14.png" class="product-img" alt="Skateboard Shoe 2">
+            <button class="fav-btn" aria-label="Add Skateboard Shoe to favorites">♡</button>
+          </div>
+          <h4 class="product-title">Skateboard Shoe</h4>
+          <p class="product-price">$125</p>
+        </div>
+
+        <!-- Product 4 (large) -->
+        <div class="product-card">
+          <div class="product-img-wrap large">
+            <img src="assets/image 15.png" class="product-img" alt="Wide Skateboard Shoe">
+            <button class="fav-btn" aria-label="Add Wide Skateboard Shoe to favorites">♡</button>
+          </div>
+          <h4 class="product-title">Skateboard Shoe</h4>
+          <p class="product-price">$125</p>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/image 12.png" class="product-img" alt="Basket Shoe">
+            <button class="fav-btn" aria-label="Add Basket Shoe to favorites">♡</button>
+          </div>
+          <h4 class="product-title">Basket Shoe</h4>
+          <p class="product-price">$125</p>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card">
+          <div class="product-img-wrap">
+            <img src="assets/image 13.png" class="product-img" alt="Sportwear Shoe">
+            <button class="fav-btn" aria-label="Add Sportwear Shoe to favorites">♡</button>
+          </div>
+          <h4 class="product-title">Sportwear Shoe</h4>
+          <p class="product-price">$159</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EXPLORE BY COLORS -->
+    <section class="colors-section" aria-label="Explore by colors">
+      <div class="colors-inner">
+
+        <div class="colors-heading">
+          <h2>Explore<br/>by Colors</h2>
+        </div>
+
+        <div class="colors-pills" role="list">
+          <button class="color-pill" type="button" data-color="red">
+            <span class="swatch" style="background:#F28B8B"></span>
+            RED PASTEL
+          </button>
+
+          <button class="color-pill" type="button" data-color="lime">
+            <span class="swatch" style="background:#CFF4A8"></span>
+            LIME GREEN
+          </button>
+
+          <button class="color-pill" type="button" data-color="navy">
+            <span class="swatch" style="background:#12345A"></span>
+            NAVY BLUE
+          </button>
+
+          <button class="color-pill" type="button" data-color="white">
+            <span class="swatch" style="background:#FFFFFF;border:1px solid #E6E6E6"></span>
+            CLEAN WHITE
+          </button>
+
+          <button class="color-pill" type="button" data-color="blue">
+            <span class="swatch" style="background:#8FC9FF"></span>
+            BLUE SKY
+          </button>
+
+          <button class="color-pill" type="button" data-color="purple">
+            <span class="swatch" style="background:#C79CFF"></span>
+            PURPLE
+          </button>
+
+          <button class="color-pill" type="button" data-color="pink">
+            <span class="swatch" style="background:#FFB3D1"></span>
+            PINK
+          </button>
+
+          <button class="color-pill" type="button" data-color="yellow">
+            <span class="swatch" style="background:#FFE08A"></span>
+            YELLOW
+          </button>
+
+          <button class="color-pill" type="button" data-color="darkgreen">
+            <span class="swatch" style="background:#2F8F5C"></span>
+            DARK GREEN
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- WHY YOU'LL LOVE SHOPPING HERE -->
+    <section class="love-section">
+
+      <h2 class="love-heading">Why you’ll love to<br/>shop on our website</h2>
+
+      <div class="love-grid">
+
+        <div class="love-card">
+          <div class="love-icon">♡</div>
+          <h3 class="love-title">Take care with love</h3>
+          <p class="love-desc">
+            We take care your package with full of attention and of course full of love.
+            We want to make sure you’ll receive your package like you receive your birthday gift.
+          </p>
+        </div>
+
+        <div class="love-card">
+          <div class="love-icon">📞</div>
+          <h3 class="love-title">Friendly Customer Service</h3>
+          <p class="love-desc">
+            You do not need to worry when you want to check your package. We will always answer whatever your questions.
+          </p>
+        </div>
+
+        <div class="love-card">
+          <div class="love-icon">⟲</div>
+          <h3 class="love-title">Refund Process</h3>
+          <p class="love-desc">
+            Refund is a such bad experience and we don’t want that thing happen to you. But when it’s happen we will make sure you will through smooth and friendly process.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- FROM THE BLOG -->
+    <section class="blog-section">
+
+      <h3 class="blog-heading">From The Blog</h3>
+
+      <div class="blog-card">
+
+        <!-- Left Image -->
+        <div class="blog-image">
+          <img src="assets/image 18.png" alt="Blog Image">
+        </div>
+
+        <!-- Right Content -->
+        <div class="blog-content">
+          <h2 class="blog-title">
+            How to combine your<br>
+            daily outfit to looks<br>
+            fresh and cool.
+          </h2>
+
+          <p class="blog-desc">
+            Maybe you don’t need to buy new clothes to have nice, cool, fresh looking outfit everyday. Maybe what you need is to combine your clothes collections. Mix and match is the key.
+          </p>
+
+          <a href="#" class="blog-btn">READ MORE</a>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner container">
+      <!-- Left column: brand + copy + newsletter -->
+      <div class="footer-left">
+        <div class="footer-brand">ECOMMERCE</div>
+        <p class="footer-desc">
+          Ecommerce is a free UI Kit from Paperpillar that you can use for your personal or commercial project.
+        </p>
+
+        <form class="footer-newsletter" action="#" method="post" aria-label="Subscribe to newsletter">
+          <label for="footer-email" class="sr-only">Email address</label>
+          <input id="footer-email" name="email" type="email" placeholder="Type your email address" required>
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+
+      <!-- Divider (visual) -->
+      <div class="footer-divider" aria-hidden="true"></div>
+
+      <!-- Right columns -->
+      <div class="footer-right">
+        <div class="footer-col">
+          <h4>POPULAR</h4>
+          <ul>
+            <li><a href="#">Shoes</a></li>
+            <li><a href="#">T-Shirt</a></li>
+            <li><a href="#">Jackets</a></li>
+            <li><a href="#">Hat</a></li>
+            <li><a href="#">Accessories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>MENU</h4>
+          <ul>
+            <li><a href="#">All Category</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Special Events</a></li>
+            <li><a href="#">Testimonial</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>OTHER</h4>
+          <ul>
+            <li><a href="#">Tracking Package</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Terms and Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    (function () {
+      const hamb = document.getElementById('hamburger');
+      const nav = document.getElementById('primary-nav');
+
+      if (!hamb || !nav) return;
+
+      hamb.addEventListener('click', () => {
+        const expanded = hamb.getAttribute('aria-expanded') === 'true';
+        hamb.setAttribute('aria-expanded', String(!expanded));
+        nav.classList.toggle('open');
+      });
+
+      // Close nav when resizing to desktop
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 900) {
+          nav.classList.remove('open');
+          hamb.setAttribute('aria-expanded', 'false');
+        }
+      });
+    })();
+  </script>
+
+</body>
+</html>
